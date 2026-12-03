@@ -1,7 +1,7 @@
 # Phase 3 Experiments: Questions 6–10
 
 How to reproduce the evidence for **Q6 Join strategy, Q7 Skew, Q8 Caching, Q9 PACELC and Q10 New features**.
-All five run from one script, `phase3.py` (the same script also contains Q1–Q5).
+All five run from one script, `phase3.py`.
 
 Tested with Cassandra 5.0.9 (single node, Docker), Python 3.12, `cassandra-driver` 3.30.1.
 
